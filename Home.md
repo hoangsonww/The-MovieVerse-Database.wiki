@@ -69,6 +69,6 @@ The MovieVerse is licensed under MIT.
 
 ## Contact Us
 For further inquiries or support, feel free to contact us at:
-- **Email**: hoangson091104@gmail.com
+- **Email**: info@movie-verse.com
 
 ---
