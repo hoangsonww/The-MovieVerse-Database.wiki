@@ -58,7 +58,7 @@ The MovieVerse is an innovative app designed to bring a comprehensive movie data
 ---
 
 ## Feedback and Support
-If you encounter any issues or have feedback to share, please submit them to our [Issues Page](https://github.com/hoangsonww/The-MovieVerse-Database/issues). For additional support, contact us at hoangson091104@gmail.com.
+If you encounter any issues or have feedback to share, please submit them to our [Issues Page](https://github.com/hoangsonww/The-MovieVerse-Database/issues). For additional support, contact us at info@movie-verse.com.
 
 ---
 
@@ -69,6 +69,6 @@ The MovieVerse is licensed under MIT.
 
 ## Contact Us
 For further inquiries or support, feel free to contact us at:
-- **Email**: info@movie-verse.com
+- **Email**: [info@movie-verse.com](mailto:info@movie-verse.com).
 
 ---
