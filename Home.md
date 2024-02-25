@@ -30,7 +30,7 @@ The MovieVerse is an innovative app designed to bring a comprehensive movie data
 ---
 
 ## Getting Started
-### Web App:
+### Web App
 - Go to URL: https://movie-verse.com.
 - Enjoy the app!
 
